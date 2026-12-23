@@ -1,0 +1,9 @@
+# Versions used in the handbook's December 2026 local validation.
+# Python 3.11+ for these pins; Python 3.12 is the tested baseline.
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+scikit-learn==1.8.0
+joblib==1.5.3
+mcp==1.29.0
+pydantic==2.13.4

@@ -1,0 +1,837 @@
+{
+  "book": "The AI Engineering Interview Handbook",
+  "author": "Satya Sekhar Das Mandal",
+  "edition": "Proofread manuscript, December 2026",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "The AI Engineer’s Role and Career Roadmap",
+      "start_book_page": 1,
+      "questions": [
+        1,
+        16
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Python, SQL and Data Structures for AI",
+      "start_book_page": 21,
+      "questions": [
+        17,
+        33
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Mathematics and Statistics for AI Interviews",
+      "start_book_page": 43,
+      "questions": [
+        34,
+        50
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Supervised and Unsupervised Learning",
+      "start_book_page": 63,
+      "questions": [
+        51,
+        67
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Model Evaluation, Validation and Optimization",
+      "start_book_page": 87,
+      "questions": [
+        68,
+        84
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Feature Engineering and Data Preprocessing",
+      "start_book_page": 111,
+      "questions": [
+        85,
+        101
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Neural Networks and Deep Learning Fundamentals",
+      "start_book_page": 135,
+      "questions": [
+        102,
+        118
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Convolutional Neural Networks and Computer Vision",
+      "start_book_page": 159,
+      "questions": [
+        119,
+        135
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Recurrent Neural Networks and Sequence Modeling",
+      "start_book_page": 185,
+      "questions": [
+        136,
+        152
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Transformers and Attention Mechanisms",
+      "start_book_page": 213,
+      "questions": [
+        153,
+        169
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Large Language Models: Architecture, Training and Inference",
+      "start_book_page": 243,
+      "questions": [
+        170,
+        186
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Fine-Tuning LLMs: LoRA, QLoRA and Parameter-Efficient Adaptation",
+      "start_book_page": 275,
+      "questions": [
+        187,
+        204
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Prompt Engineering and Context Design",
+      "start_book_page": 309,
+      "questions": [
+        205,
+        222
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "start_book_page": 345,
+      "questions": [
+        223,
+        240
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Vector Databases and Semantic Search",
+      "start_book_page": 383,
+      "questions": [
+        241,
+        258
+      ]
+    },
+    {
+      "number": 16,
+      "title": "AI Agents: Architecture and Orchestration",
+      "start_book_page": 421,
+      "questions": [
+        259,
+        276
+      ]
+    },
+    {
+      "number": 17,
+      "title": "Model Context Protocol (MCP)",
+      "start_book_page": 459,
+      "questions": [
+        277,
+        294
+      ]
+    },
+    {
+      "number": 18,
+      "title": "LLM Adaptation in Practice: Training and Preference Optimization",
+      "start_book_page": 499,
+      "questions": [
+        295,
+        312
+      ]
+    },
+    {
+      "number": 19,
+      "title": "LLM Evaluation, Benchmarking and Responsible AI",
+      "start_book_page": 537,
+      "questions": [
+        313,
+        330
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Production LLMOps and MLOps",
+      "start_book_page": 575,
+      "questions": [
+        331,
+        348
+      ]
+    },
+    {
+      "number": 21,
+      "title": "AI Security, Privacy and Governance",
+      "start_book_page": 615,
+      "questions": [
+        349,
+        366
+      ]
+    },
+    {
+      "number": 22,
+      "title": "AI System Design Interviews: Foundations and Capacity Planning",
+      "start_book_page": 655,
+      "questions": [
+        367,
+        386
+      ]
+    },
+    {
+      "number": 23,
+      "title": "AI Coding Interviews: Foundations and Algorithms",
+      "start_book_page": 697,
+      "questions": [
+        387,
+        406
+      ]
+    },
+    {
+      "number": 24,
+      "title": "Data Engineering for AI Interviews",
+      "start_book_page": 735,
+      "questions": [
+        407,
+        424
+      ]
+    },
+    {
+      "number": 25,
+      "title": "AI Cloud, GPU Infrastructure and Performance Engineering",
+      "start_book_page": 775,
+      "questions": [
+        425,
+        442
+      ]
+    },
+    {
+      "number": 26,
+      "title": "Advanced AI System Design Interviews",
+      "start_book_page": 811,
+      "questions": [
+        443,
+        456
+      ]
+    },
+    {
+      "number": 27,
+      "title": "Applied AI Coding Interviews: Retrieval and Reliability",
+      "start_book_page": 845,
+      "questions": [
+        457,
+        470
+      ]
+    },
+    {
+      "number": 28,
+      "title": "AI Engineering Behavioral and Leadership Interviews",
+      "start_book_page": 873,
+      "questions": [
+        471,
+        480
+      ]
+    },
+    {
+      "number": 29,
+      "title": "AI Engineering Mock Interviews",
+      "start_book_page": 901,
+      "questions": [
+        481,
+        490
+      ]
+    },
+    {
+      "number": 30,
+      "title": "AI Engineering Interview Roadmap and Final Revision",
+      "start_book_page": 929,
+      "questions": [
+        491,
+        500
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "L01",
+      "title": "Build a ticket-routing baseline",
+      "chapter": 1,
+      "book_page": 15,
+      "entrypoint": "chapter01/labs/lab01.py",
+      "helpers": []
+    },
+    {
+      "id": "L02",
+      "title": "Build an evidence-based release gate",
+      "chapter": 1,
+      "book_page": 17,
+      "entrypoint": "chapter01/labs/lab02.py",
+      "helpers": []
+    },
+    {
+      "id": "L03",
+      "title": "Validate and de-duplicate JSON records",
+      "chapter": 2,
+      "book_page": 35,
+      "entrypoint": "chapter02/labs/lab03.py",
+      "helpers": []
+    },
+    {
+      "id": "L04",
+      "title": "Measure model outcomes with SQL",
+      "chapter": 2,
+      "book_page": 38,
+      "entrypoint": "chapter02/labs/lab04.py",
+      "helpers": []
+    },
+    {
+      "id": "L05",
+      "title": "Train linear regression from scratch",
+      "chapter": 3,
+      "book_page": 58,
+      "entrypoint": "chapter03/labs/lab05.py",
+      "helpers": []
+    },
+    {
+      "id": "L06",
+      "title": "Compare supervised classifiers",
+      "chapter": 4,
+      "book_page": 80,
+      "entrypoint": "chapter04/labs/lab06.py",
+      "helpers": []
+    },
+    {
+      "id": "L07",
+      "title": "Discover segments with k-means",
+      "chapter": 4,
+      "book_page": 83,
+      "entrypoint": "chapter04/labs/lab07.py",
+      "helpers": []
+    },
+    {
+      "id": "L08",
+      "title": "Group-aware nested validation",
+      "chapter": 5,
+      "book_page": 104,
+      "entrypoint": "chapter05/labs/lab08.py",
+      "helpers": []
+    },
+    {
+      "id": "L09",
+      "title": "Tune a cost-sensitive threshold",
+      "chapter": 5,
+      "book_page": 107,
+      "entrypoint": "chapter05/labs/lab09.py",
+      "helpers": []
+    },
+    {
+      "id": "L10",
+      "title": "Build a mixed-type feature pipeline",
+      "chapter": 6,
+      "book_page": 128,
+      "entrypoint": "chapter06/labs/lab10.py",
+      "helpers": []
+    },
+    {
+      "id": "L11",
+      "title": "Point-in-time historical features",
+      "chapter": 6,
+      "book_page": 131,
+      "entrypoint": "chapter06/labs/lab11.py",
+      "helpers": []
+    },
+    {
+      "id": "L12",
+      "title": "Backpropagation from scratch",
+      "chapter": 7,
+      "book_page": 152,
+      "entrypoint": "chapter07/labs/lab12.py",
+      "helpers": []
+    },
+    {
+      "id": "L13",
+      "title": "Train a multiclass MLP with early stopping",
+      "chapter": 7,
+      "book_page": 155,
+      "entrypoint": "chapter07/labs/lab13.py",
+      "helpers": []
+    },
+    {
+      "id": "L14",
+      "title": "Implement a 2D convolution",
+      "chapter": 8,
+      "book_page": 176,
+      "entrypoint": "chapter08/labs/lab14.py",
+      "helpers": []
+    },
+    {
+      "id": "L15",
+      "title": "Train a compact CNN from scratch",
+      "chapter": 8,
+      "book_page": 179,
+      "entrypoint": "chapter08/labs/lab15.py",
+      "helpers": []
+    },
+    {
+      "id": "L16",
+      "title": "Implement masked recurrent cells",
+      "chapter": 9,
+      "book_page": 203,
+      "entrypoint": "chapter09/labs/lab16.py",
+      "helpers": []
+    },
+    {
+      "id": "L17",
+      "title": "Train a recurrent forecaster",
+      "chapter": 9,
+      "book_page": 206,
+      "entrypoint": "chapter09/labs/lab17.py",
+      "helpers": []
+    },
+    {
+      "id": "L18",
+      "title": "Build masked multi-head attention",
+      "chapter": 10,
+      "book_page": 233,
+      "entrypoint": "chapter10/labs/lab18.py",
+      "helpers": []
+    },
+    {
+      "id": "L19",
+      "title": "Verify a cached Transformer decoder",
+      "chapter": 10,
+      "book_page": 236,
+      "entrypoint": "chapter10/labs/lab19.py",
+      "helpers": []
+    },
+    {
+      "id": "L20",
+      "title": "Create a byte-pair tokenizer",
+      "chapter": 11,
+      "book_page": 264,
+      "entrypoint": "chapter11/labs/lab20.py",
+      "helpers": []
+    },
+    {
+      "id": "L21",
+      "title": "Train a tiny causal language model",
+      "chapter": 11,
+      "book_page": 267,
+      "entrypoint": "chapter11/labs/lab21.py",
+      "helpers": []
+    },
+    {
+      "id": "L22",
+      "title": "Train a LoRA update",
+      "chapter": 12,
+      "book_page": 301,
+      "entrypoint": "chapter12/labs/lab22.py",
+      "helpers": []
+    },
+    {
+      "id": "L23",
+      "title": "4-bit base + LoRA",
+      "chapter": 12,
+      "book_page": 304,
+      "entrypoint": "chapter12/labs/lab23.py",
+      "helpers": []
+    },
+    {
+      "id": "L24",
+      "title": "Budgeted context compiler",
+      "chapter": 13,
+      "book_page": 336,
+      "entrypoint": "chapter13/labs/lab24.py",
+      "helpers": []
+    },
+    {
+      "id": "L25",
+      "title": "Prompt regression harness",
+      "chapter": 13,
+      "book_page": 340,
+      "entrypoint": "chapter13/labs/lab25.py",
+      "helpers": []
+    },
+    {
+      "id": "L26",
+      "title": "Scoped BM25 retrieval",
+      "chapter": 14,
+      "book_page": 373,
+      "entrypoint": "chapter14/labs/lab26.py",
+      "helpers": []
+    },
+    {
+      "id": "L27",
+      "title": "Hybrid search evaluation",
+      "chapter": 14,
+      "book_page": 377,
+      "entrypoint": "chapter14/labs/lab27.py",
+      "helpers": []
+    },
+    {
+      "id": "L28",
+      "title": "Persistent scoped vector store",
+      "chapter": 15,
+      "book_page": 412,
+      "entrypoint": "chapter15/labs/lab28.py",
+      "helpers": []
+    },
+    {
+      "id": "L29",
+      "title": "Build and benchmark IVF search",
+      "chapter": 15,
+      "book_page": 416,
+      "entrypoint": "chapter15/labs/lab29.py",
+      "helpers": []
+    },
+    {
+      "id": "L30",
+      "title": "Build a bounded tool loop",
+      "chapter": 16,
+      "book_page": 450,
+      "entrypoint": "chapter16/labs/lab30.py",
+      "helpers": []
+    },
+    {
+      "id": "L31",
+      "title": "Durable approval workflow",
+      "chapter": 16,
+      "book_page": 454,
+      "entrypoint": "chapter16/labs/lab31.py",
+      "helpers": []
+    },
+    {
+      "id": "L32",
+      "title": "Python SDK client and server",
+      "chapter": 17,
+      "book_page": 488,
+      "entrypoint": "chapter17/labs/lab32_client.py",
+      "helpers": [
+        "chapter17/labs/lab32_server.py"
+      ]
+    },
+    {
+      "id": "L33",
+      "title": "Modern wire-level fixture",
+      "chapter": 17,
+      "book_page": 492,
+      "entrypoint": "chapter17/labs/lab33_client.py",
+      "helpers": [
+        "chapter17/labs/lab33_server.py"
+      ]
+    },
+    {
+      "id": "L34",
+      "title": "Train a low-rank adapter",
+      "chapter": 18,
+      "book_page": 529,
+      "entrypoint": "chapter18/labs/lab34.py",
+      "helpers": []
+    },
+    {
+      "id": "L35",
+      "title": "Optimize preference pairs",
+      "chapter": 18,
+      "book_page": 532,
+      "entrypoint": "chapter18/labs/lab35.py",
+      "helpers": []
+    },
+    {
+      "id": "L36",
+      "title": "Evaluate RAG traces",
+      "chapter": 19,
+      "book_page": 567,
+      "entrypoint": "chapter19/labs/lab36.py",
+      "helpers": []
+    },
+    {
+      "id": "L37",
+      "title": "Paired bootstrap and judge checks",
+      "chapter": 19,
+      "book_page": 571,
+      "entrypoint": "chapter19/labs/lab37.py",
+      "helpers": []
+    },
+    {
+      "id": "L38",
+      "title": "Release integrity and canary gate",
+      "chapter": 20,
+      "book_page": 606,
+      "entrypoint": "chapter20/labs/lab38.py",
+      "helpers": []
+    },
+    {
+      "id": "L39",
+      "title": "Reliable async model gateway",
+      "chapter": 20,
+      "book_page": 610,
+      "entrypoint": "chapter20/labs/lab39.py",
+      "helpers": []
+    },
+    {
+      "id": "L40",
+      "title": "Tenant-safe retrieval and revocation",
+      "chapter": 21,
+      "book_page": 646,
+      "entrypoint": "chapter21/labs/lab40.py",
+      "helpers": []
+    },
+    {
+      "id": "L41",
+      "title": "Action-bound approval gate",
+      "chapter": 21,
+      "book_page": 650,
+      "entrypoint": "chapter21/labs/lab41.py",
+      "helpers": []
+    },
+    {
+      "id": "L42",
+      "title": "Capacity and cost worksheet",
+      "chapter": 22,
+      "book_page": 687,
+      "entrypoint": "chapter22/labs/lab42.py",
+      "helpers": []
+    },
+    {
+      "id": "L43",
+      "title": "Burst admission simulation",
+      "chapter": 22,
+      "book_page": 691,
+      "entrypoint": "chapter22/labs/lab43.py",
+      "helpers": []
+    },
+    {
+      "id": "L44",
+      "title": "Build a sparse search engine",
+      "chapter": 23,
+      "book_page": 726,
+      "entrypoint": "chapter23/labs/lab44.py",
+      "helpers": []
+    },
+    {
+      "id": "L45",
+      "title": "Logistic regression from scratch",
+      "chapter": 23,
+      "book_page": 730,
+      "entrypoint": "chapter23/labs/lab45.py",
+      "helpers": []
+    },
+    {
+      "id": "L46",
+      "title": "Transactional event replay",
+      "chapter": 24,
+      "book_page": 766,
+      "entrypoint": "chapter24/labs/lab46.py",
+      "helpers": []
+    },
+    {
+      "id": "L47",
+      "title": "Point-in-time SQL feature join",
+      "chapter": 24,
+      "book_page": 770,
+      "entrypoint": "chapter24/labs/lab47.py",
+      "helpers": []
+    },
+    {
+      "id": "L48",
+      "title": "Batching under a latency limit",
+      "chapter": 25,
+      "book_page": 805,
+      "entrypoint": "chapter25/labs/lab48.py",
+      "helpers": []
+    },
+    {
+      "id": "L49",
+      "title": "Tenant-aware answer cache",
+      "chapter": 26,
+      "book_page": 838,
+      "entrypoint": "chapter26/labs/lab49.py",
+      "helpers": []
+    },
+    {
+      "id": "L50",
+      "title": "Build a retrieval regression gate",
+      "chapter": 27,
+      "book_page": 867,
+      "entrypoint": "chapter27/labs/lab50.py",
+      "helpers": []
+    }
+  ],
+  "additional_scripts": [
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/checks.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q387.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q388.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q389.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q390.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q391.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q392.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q393.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q394.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q395.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q396.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q397.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q398.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q399.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q400.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q401.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q402.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q403.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q404.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q405.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/q406.py"
+    },
+    {
+      "chapter": 23,
+      "entrypoint": "chapter23/problems/test_window.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q457.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q458.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q459.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q460.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q461.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q462.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q463.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q464.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q465.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q466.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q467.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q468.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q469.py"
+    },
+    {
+      "chapter": 27,
+      "entrypoint": "chapter27/snippets/q470.py"
+    },
+    {
+      "chapter": 29,
+      "entrypoint": "chapter29/snippets/q483.py"
+    },
+    {
+      "chapter": 29,
+      "entrypoint": "chapter29/snippets/q484.py"
+    }
+  ]
+}
